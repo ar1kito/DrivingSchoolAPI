@@ -1,0 +1,11 @@
+# Build output
+bin/
+obj/
+
+# Rider / Visual Studio settings
+.idea/
+.vs/
+*.user
+
+# Local-only settings
+appsettings.Development.json
